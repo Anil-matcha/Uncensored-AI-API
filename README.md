@@ -10,6 +10,7 @@ A practical guide to Muapi's abliterated LLM API: 21 model-specific REST endpoin
 
 ## Related Projects
 
+- [Abliterated LLM API on Hugging Face](https://huggingface.co/Muapi/Abliterated-LLM-API) — model card, pricing and OpenAPI file
 - [Muapi API quick start](https://muapi.ai/docs/quick-start) — account setup and API basics.
 - [awesome-abliterated-llms](https://github.com/Anil-matcha/awesome-abliterated-llms) — a broader, source-aware index of hosted and open-weight abliterated LLMs.
 - [uncensored-coding-models](https://github.com/Anil-matcha/uncensored-coding-models) — coding-agent setup notes and model evaluations.
